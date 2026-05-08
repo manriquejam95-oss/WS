@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>WebSys 1 - Product Store</title>
+    <link rel="stylesheet" href="manrique.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My Simple Shop</h1>
+      <div id="cart-counter">Items in Cart: <span id="count-val">0</span></div>
+    </header>
+
+    <main>
+      <!-- Product Grid -->
+      <section id="product-list" class="grid-container"></section>
+
+      <hr />
+
+      <!-- Shopping Cart -->
+      <section id="shopping-cart">
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items">
+          <!-- Items will be injected here -->
+        </div>
+        <div id="cart-summary">
+          <p>Total: $<span id="total-price">0.00</span></p>
+          <button id="clear-cart">Clear Cart</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- In your index.html -->
+    <script src="data.js"></script>
+    <script src="product.js"></script>
+  </body>
+</html>
